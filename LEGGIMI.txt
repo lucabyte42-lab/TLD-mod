@@ -1,0 +1,43 @@
+SLITTA DI LUCA - mod per The Long Dark (Steam, modalità Sopravvivenza)
+=====================================================================
+
+Cosa serve
+----------
+- The Long Dark su Steam, aggiornato.
+- MelonLoader 0.7.x installato nel gioco (https://github.com/LavaGang/MelonLoader).
+  Al primo avvio con MelonLoader il gioco ci mette qualche minuto in più a partire: è normale.
+
+Installazione
+-------------
+1. Apri la cartella del gioco (su Steam: tasto destro su The Long Dark > Gestisci > Sfoglia i file locali).
+2. Copia lì dentro le cartelle "Mods" e "UserData" di questo pacchetto, unendole a quelle che ci sono già.
+   Alla fine devi avere:
+     Mods\SlittaDiLuca.dll
+     UserData\SlittaDiLuca\slitta.bin   (e le immagini accanto)
+     UserData\SlittaDiLuca\icone\...
+     UserData\SlittaDiLuca\taccuino\it\... e taccuino\en\...
+     UserData\scintille-1.wav ... esplosione.wav
+3. Avvia il gioco.
+
+Come si gioca
+-------------
+La mod non aggiunge menu, tasti o scorciatoie: tutto si trova e si costruisce in partita.
+Comincia cercando il taccuino di Luca: è nell'officina degli elicotteri del Campo d'aviazione abbandonato (DLC "Tales from the Far Territory").
+Il DLC serve solo per arrivare al taccuino: quello che il taccuino insegna funziona anche senza DLC.
+I testi seguono la lingua del gioco: italiano se il gioco è in italiano, inglese altrimenti.
+
+Il resto lo scopri leggendo.
+
+Salvataggi
+----------
+Ogni partita ha le sue cose: quello che costruisci in una partita non compare nelle altre.
+La mod le ricorda in UserData\SlittaDiLuca\salvataggi\. Una partita nuova parte da zero.
+
+Disinstallare
+-------------
+Togli Mods\SlittaDiLuca.dll. I tuoi salvataggi restano validi: la slitta, il cane e il gufo semplicemente non ci sono più,
+le frecce esplosive tornano normali frecce semplici; un rampino lasciato appeso a una parete va perso, con la sua corda.
+
+Se qualcosa non va
+------------------
+Manda il file MelonLoader\Latest.log che trovi nella cartella del gioco, subito dopo aver chiuso il gioco.

@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<title>Taccuino di Luca – la slitta</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+body{margin:0}
+a{color:#1F2A44}a:hover{color:#0B1222}
+</style>
+</helmet>
+<div style="width: 860px; height: 1080px; box-sizing: border-box; padding: 40px 56px 0 56px; display: flex; flex-direction: column; gap: 14px; background-color: #F2EBDC; background-image: linear-gradient(rgba(60,90,140,0.09) 1px, transparent 1px), linear-gradient(90deg, rgba(60,90,140,0.09) 1px, transparent 1px); background-size: 24px 24px; font-family: 'Caveat', cursive; color: #1F2A44">
+  <div style="display: flex; justify-content: space-between; align-items: baseline; border-bottom: 2px solid #1F2A44; padding-bottom: 4px">
+    <h1 style="margin: 0; font-size: 40px; font-weight: 700">Taccuino di Luca</h1>
+    <span style="font-size: 26px">1 / 4</span>
+  </div>
+  <p style="margin: 0; font-size: 24px; line-height: 1.25">Se stai leggendo, sono passato di qui prima di te. Ho passato qualche inverno in questa officina, a lavorare e ad aspettare. Poi ho trovato il modo di andarmene: con una slitta. Ti lascio il progetto, magari serve anche a te. Il freddo non si batte, ma si può smettere di camminarci dentro a piedi.</p>
+  <p style="margin: 0; font-size: 24px; line-height: 1.25"><b style="font-size: 28px">LA SLITTA.</b> Si guida in piedi. Un motore Stirling: una fiamma scalda il cilindro, il volano gira, la cinghia trascina i pattini. Dieci ore di lavoro, e all'aperto: da nessuna porta passerebbe, e nessun banco è abbastanza grande. Me ne sono accorto tardi. Si accende con un fiammifero, beve olio per lanterne, e scalda chi le sta vicino.</p>
+
+  <svg viewBox="0 0 748 360" width="748" height="360" role="img" aria-label="Disegno a mano della slitta vista di lato: pattini, pianale di assi, manubrio, tanica, lanterna sotto il cilindro, volano e cinghia" style="display: block">
+    <g fill="none" stroke="#1F2A44" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+      <!-- runners -->
+      <path d="M 70 300 Q 36 298 40 268 Q 44 250 62 256"/>
+      <path d="M 70 300 L 650 301 Q 690 300 700 280 Q 706 266 694 262"/>
+      <path d="M 88 310 L 662 311 Q 700 310 708 292" stroke-dasharray="6 6" opacity="0.55"/>
+      <!-- struts -->
+      <path d="M 130 262 L 126 300"/><path d="M 300 262 L 302 300"/><path d="M 470 262 L 468 300"/><path d="M 610 262 L 612 300"/>
+      <!-- deck of planks -->
+      <path d="M 100 238 L 650 236 L 652 262 L 102 264 Z"/>
+      <path d="M 160 238 L 161 263"/><path d="M 220 237 L 220 263"/><path d="M 280 237 L 281 263"/><path d="M 340 237 L 340 263"/><path d="M 400 237 L 401 263"/><path d="M 460 237 L 460 263"/><path d="M 520 236 L 521 262"/><path d="M 580 236 L 580 262"/>
+      <!-- handlebar post -->
+      <path d="M 112 238 L 94 86"/><path d="M 124 238 L 106 86"/>
+      <path d="M 66 84 Q 100 74 134 80"/>
+      <!-- leather foot straps -->
+      <path d="M 150 236 Q 170 222 192 236" stroke-width="3.2"/>
+      <path d="M 196 236 Q 216 222 238 236" stroke-width="3.2"/>
+      <!-- jerry can -->
+      <path d="M 262 236 L 262 176 L 318 176 L 326 186 L 326 236 Z"/>
+      <path d="M 272 176 L 276 164 L 300 164 L 304 176"/>
+      <path d="M 270 192 L 318 228 M 318 192 L 270 228" opacity="0.6"/>
+      <!-- fuel line -->
+      <path d="M 326 200 Q 380 196 398 214" stroke-dasharray="5 5"/>
+      <!-- storm lantern = burner -->
+      <path d="M 396 236 L 450 236 L 446 222 L 400 222 Z"/>
+      <path d="M 404 222 L 404 186 M 442 222 L 442 186"/>
+      <path d="M 398 186 L 448 186 L 438 174 L 408 174 Z"/>
+      <path d="M 423 214 Q 414 204 423 192 Q 432 204 423 214 Z" stroke-width="1.8"/>
+      <!-- cylinder with fins -->
+      <path d="M 392 120 L 486 120 L 486 162 L 392 162 Z"/>
+      <path d="M 404 120 L 404 162 M 416 120 L 416 162 M 428 120 L 428 162 M 440 120 L 440 162"/>
+      <path d="M 486 141 L 540 118"/>
+      <!-- frame posts holding engine -->
+      <path d="M 398 162 L 396 236 M 480 162 L 482 236" opacity="0.6"/>
+      <!-- flywheel -->
+      <circle cx="566" cy="108" r="52"/>
+      <circle cx="566" cy="108" r="8"/>
+      <path d="M 566 56 L 566 160 M 514 108 L 618 108 M 529 71 L 603 145 M 603 71 L 529 145" opacity="0.7"/>
+      <path d="M 566 160 L 566 236 M 552 160 L 548 236" opacity="0.6"/>
+      <!-- belt (rope) to the drive drum -->
+      <circle cx="636" cy="282" r="14"/>
+      <path d="M 616 104 Q 640 190 650 282" stroke-dasharray="2 7" stroke-width="3"/>
+      <path d="M 520 128 Q 600 220 622 284" stroke-dasharray="2 7" stroke-width="3"/>
+      <!-- direction arrow -->
+      <path d="M 660 46 L 728 46 M 716 36 L 728 46 L 716 56"/>
+      <!-- leader lines -->
+      <path d="M 40 150 Q 70 140 92 130" stroke-width="1.4"/>
+      <path d="M 196 130 Q 240 140 268 168" stroke-width="1.4"/>
+      <path d="M 330 70 Q 380 80 404 116" stroke-width="1.4"/>
+      <path d="M 300 330 Q 380 330 418 238" stroke-width="1.4"/>
+      <path d="M 150 334 Q 176 300 200 258" stroke-width="1.4"/>
+      <path d="M 560 334 Q 556 318 540 304" stroke-width="1.4"/>
+    </g>
+    <g font-family="Caveat, cursive" font-size="21" fill="#1F2A44">
+      <text x="2" y="168">manubrio</text>
+      <text x="150" y="124">tanica = serbatoio</text>
+      <text x="268" y="62">cilindro</text>
+      <text x="530" y="34">volano</text>
+      <text x="672" y="76">avanti</text>
+      <text x="660" y="190">corda =</text>
+      <text x="660" y="212">cinghia</text>
+      <text x="196" y="352">lanterna antivento = bruciatore</text>
+      <text x="70" y="352">pianale: assi</text>
+      <text x="494" y="352">pattini e telaio: ferraglia</text>
+      <text x="176" y="212">cuoio</text>
+    </g>
+  </svg>
+
+  <div style="display: flex; flex-direction: column; gap: 6px; border: 2px dashed rgba(31,42,68,0.55); border-radius: 6px; padding: 12px 18px">
+    <span style="font-size: 28px; font-weight: 700">Serve</span>
+    <div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 24px; row-gap: 2px; font-size: 24px; line-height: 1.2">
+      <span>☐ 10 × Legna di recupero</span>
+      <span>☐ 1 × Lanterna antivento</span>
+      <span>☐ 12 × Ferraglia</span>
+      <span>☐ 1 × Tanica</span>
+      <span>☐ 1 × Corda da alpinismo</span>
+      <span>☐ 2 × Cuoio seccato</span>
+    </div>
+    <span style="font-size: 23px; line-height: 1.2">Attrezzi semplici o di qualità · 10 ore · solo all'aperto, mai al banco</span>
+  </div>
+
+  <div style="margin-top: auto; margin-left: -56px; margin-right: -56px; padding: 10px 56px 14px 56px; border-top: 1px solid rgba(31,42,68,0.25); display: flex; justify-content: flex-end; gap: 28px; font-family: system-ui, sans-serif; font-size: 15px; color: #3B4660">
+    <span><b style="border: 1px solid #3B4660; border-radius: 4px; padding: 1px 10px">Spazio</b> pagina successiva</span>
+    <span><b style="border: 1px solid #3B4660; border-radius: 4px; padding: 1px 8px">Esc</b> chiudi</span>
+  </div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":860,"height":1080}}'>
+class Component extends DCLogic {
+renderVals() {
+return {};
+}
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<title>Taccuino di Luca – il rampino</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+body{margin:0}
+a{color:#1F2A44}a:hover{color:#0B1222}
+</style>
+</helmet>
+<div style="width: 860px; height: 1080px; box-sizing: border-box; padding: 40px 56px 0 56px; display: flex; flex-direction: column; gap: 14px; background-color: #F2EBDC; background-image: linear-gradient(rgba(60,90,140,0.09) 1px, transparent 1px), linear-gradient(90deg, rgba(60,90,140,0.09) 1px, transparent 1px); background-size: 24px 24px; font-family: 'Caveat', cursive; color: #1F2A44">
+  <div style="display: flex; justify-content: space-between; align-items: baseline; border-bottom: 2px solid #1F2A44; padding-bottom: 4px">
+    <h1 style="margin: 0; font-size: 40px; font-weight: 700">Taccuino di Luca</h1>
+    <span style="font-size: 26px">3 / 4</span>
+  </div>
+  <p style="margin: 0; font-size: 24px; line-height: 1.25"><b style="font-size: 28px">IL RAMPINO.</b> Non si costruisce: basta avere nello zaino un piede di porco e una corda da alpinismo. Usa il piede di porco: leghi la corda al centro e il rampino è già in mano. Si lancia in alto, sul bordo di una parete, e la corda resta lì finché non torni a riprenderla. Puntato in basso, oltre un ciglio, cala la corda per scendere.</p>
+
+  <svg viewBox="0 0 748 470" width="748" height="470" role="img" aria-label="Disegno a mano del rampino: un piede di porco dritto con una corda da alpinismo legata al centro e la matassa che pende sotto; accanto, come si usa in alto per salire e oltre un ciglio per scendere" style="display: block">
+    <g fill="none" stroke="#1F2A44" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+      <!-- the prybar: a straight bar, flat tip on the left, gooseneck and split claw on the right -->
+      <path d="M 44 197 L 196 194 M 232 193 L 358 191"/>
+      <path d="M 44 209 L 196 207 M 232 206 L 358 204"/>
+      <path d="M 44 197 L 22 201 L 21 206 L 44 209"/>
+      <path d="M 358 191 Q 378 190 380 178 Q 381 170 375 166"/>
+      <path d="M 358 204 Q 392 204 393 180 Q 394 163 383 156"/>
+      <path d="M 383 156 L 369 157 L 375 161 L 368 164 L 375 166" stroke-width="2"/>
+      <!-- the rope tied at the middle: three turns and the knot across them -->
+      <ellipse cx="202" cy="200" rx="6" ry="13"/>
+      <ellipse cx="214" cy="200" rx="6" ry="13"/>
+      <ellipse cx="226" cy="200" rx="6" ry="13"/>
+      <path d="M 196 188 Q 214 200 232 213" stroke-width="2"/>
+      <!-- the rest of the rope hangs down to a coil -->
+      <path d="M 216 213 Q 206 246 222 268 Q 236 288 214 306"/>
+      <ellipse cx="210" cy="330" rx="74" ry="26"/>
+      <ellipse cx="214" cy="334" rx="66" ry="22"/>
+      <ellipse cx="208" cy="338" rx="70" ry="24"/>
+      <path d="M 278 340 Q 300 352 316 372"/>
+      <!-- leaders -->
+      <path d="M 98 168 Q 104 180 110 190" stroke-width="1.4"/>
+      <path d="M 262 142 Q 244 156 230 182" stroke-width="1.4"/>
+      <path d="M 120 384 Q 132 372 146 360" stroke-width="1.4"/>
+
+      <!-- use 1: thrown high, over the edge of a wall: climb -->
+      <path d="M 470 64 L 560 64 L 560 214 M 470 64 L 470 214"/>
+      <path d="M 478 80 L 552 80 M 478 100 L 552 100 M 478 120 L 552 120 M 478 140 L 552 140 M 478 160 L 552 160 M 478 180 L 552 180 M 478 200 L 552 200" stroke-width="1.2" opacity="0.5"/>
+      <path d="M 520 59 L 552 59" stroke-width="4.5"/>
+      <path d="M 520 59 Q 512 58 514 51" stroke-width="2.4"/>
+      <path d="M 536 59 Q 558 56 565 66 L 568 74"/>
+      <path d="M 568 74 Q 574 110 566 140 Q 560 170 570 212" stroke-width="2"/>
+      <path d="M 610 196 L 610 100 M 598 114 L 610 100 L 622 114"/>
+
+      <!-- use 2: aimed low, past a ledge: climb down -->
+      <path d="M 440 290 L 600 290 L 604 440"/>
+      <path d="M 452 300 L 444 312 M 476 300 L 468 312 M 500 300 L 492 312 M 524 300 L 516 312 M 548 300 L 540 312 M 572 300 L 564 312" stroke-width="1.2" opacity="0.5"/>
+      <path d="M 552 285 L 584 285" stroke-width="4.5"/>
+      <path d="M 552 285 Q 544 284 546 277" stroke-width="2.4"/>
+      <path d="M 568 285 Q 596 282 603 292 L 606 300"/>
+      <path d="M 606 300 Q 614 340 606 370 Q 600 400 610 436" stroke-width="2"/>
+      <path d="M 652 316 L 652 412 M 640 398 L 652 412 L 664 398"/>
+    </g>
+    <g font-family="Caveat, cursive" font-size="21" fill="#1F2A44">
+      <text x="40" y="160">piede di porco</text>
+      <text x="236" y="112">corda legata</text>
+      <text x="236" y="134">al centro</text>
+      <text x="30" y="406">corda da alpinismo</text>
+      <text x="456" y="244" font-size="22" font-weight="600">in alto, sul bordo: si sale</text>
+      <text x="456" y="466" font-size="22" font-weight="600">oltre un ciglio: si scende</text>
+    </g>
+  </svg>
+
+  <div style="display: flex; flex-direction: column; gap: 6px; border: 2px dashed rgba(31,42,68,0.55); border-radius: 6px; padding: 12px 18px">
+    <span style="font-size: 28px; font-weight: 700">Serve</span>
+    <div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 24px; row-gap: 2px; font-size: 24px; line-height: 1.2">
+      <span>☐ 1 × Piede di porco</span>
+      <span>☐ 1 × Corda da alpinismo</span>
+    </div>
+    <span style="font-size: 23px; line-height: 1.2">Non si costruisce · dallo zaino: Usa sul piede di porco</span>
+  </div>
+
+  <div style="margin-top: auto; margin-left: -56px; margin-right: -56px; padding: 10px 56px 14px 56px; border-top: 1px solid rgba(31,42,68,0.25); display: flex; justify-content: flex-end; gap: 28px; font-family: system-ui, sans-serif; font-size: 15px; color: #3B4660">
+    <span><b style="border: 1px solid #3B4660; border-radius: 4px; padding: 1px 10px">Spazio</b> pagina successiva</span>
+    <span><b style="border: 1px solid #3B4660; border-radius: 4px; padding: 1px 8px">Esc</b> chiudi</span>
+  </div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":860,"height":1080}}'>
+class Component extends DCLogic {
+renderVals() {
+return {};
+}
+}
+</script>
+</body>
+</html>
