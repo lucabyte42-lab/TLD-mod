@@ -1,6 +1,6 @@
 # Luca's Sled (Slitta di Luca)
 
-![The robot dog, the survivor and the sled around a campfire](docs/img/copertina.jpg)
+![A survivor warming his hands by a campfire under the northern lights, with the robot dog, the sled and the cybernetic owl perched on its handlebar](docs/img/copertina.jpg)
 
 A mod for **The Long Dark** (Steam, Windows, MelonLoader 0.7.x) with no menus or shortcuts: everything is found and
 built in the game, starting from the notebook Luca left in a bunker before he rode away on his sled.
